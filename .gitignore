@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+venv/
+.DS_Store
+hand_landmarker.task
+*.mp4
+*.mov
