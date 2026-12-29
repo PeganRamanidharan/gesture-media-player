@@ -1,0 +1,7 @@
+# Gesture-Based Media Control System — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+pyautogui>=0.9.54
+numpy>=1.26.0
